@@ -57,11 +57,6 @@ Follow the steps below to set up and run the application locally.
 
 ### 1️⃣ **Clone the Repository**
 
-```bash
-git clone https://github.com/YOUR_USERNAME/student-routine-organizer.git
-cd student-routine-organizer
-```
-
 ---
 
 ### 2️⃣ **Import the Database**
